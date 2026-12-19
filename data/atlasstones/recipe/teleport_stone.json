@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CCC", "CIC", "CCC"],
+  "key": { "C": "minecraft:cobblestone", "I": "minecraft:iron_ingot" },
+  "result": { "id": "atlasstones:teleport_stone" }
+}
