@@ -22,10 +22,10 @@ C C C
 - **الانتقال:** اضغط على الحجر **بيد فاضية** (ضغطة عادية) وبتنتقل للوجهة المختارة. الانتقال **بدون XP** ويشتغل حتى **بين الأبعاد** (العالم العادي / النذر / الإند).
 - **اختيار الوجهة:** اضغط على الحجر وأنت **منحنٍ (Sneak)** وبيد فاضية؛ كل ضغطة تبدّل الوجهة ويظهر في الشات سطر واحد فقط: «منطقة الخشب الأسود ▶ الوجهة». بعدها اضغط ضغطة عادية للانتقال لها.
 - **الرجوع السريع:** إذا ضغطت ضغطة عادية **بدون ما تختار وجهة**، بيرجعك المود لآخر حجر انتقلت منه. كذا تقدر تروح وترجع بين حجرين بضغطات عادية بس، واختيار وجهة بالانحناء يلغي الرجوع التلقائي لتلك الرحلة.
-- **تسمية الحجر:** سمِّ **بطاقة اسم (Name Tag)** في السندان (Anvil) بالاسم اللي تبغاه، امسكها بيدك، واضغط على الحجر وأنت منحنٍ — بياخذ الحجر الاسم وينحفظ. **البطاقة ما تُستهلك**، تقدر تعيد استخدامها.
+- **تسمية الحجر:** سمِّ **أي غرض** في السندان (Anvil) بالاسم اللي تبغاه — بطاقة اسم (Name Tag)، سيف، معول، أي شي — امسكه بيدك، واضغط على الحجر وأنت منحنٍ — بياخذ الحجر الاسم وينحفظ. **الغرض ما يُستهلك**، تقدر تعيد استخدامه.
 - **إزالة الحجر:** اكسر الحجر وبينشال من السجل تلقائيًا.
 
-> ملاحظة عن بطاقات الاسم: ما تنصنع في الفانيلا. تلقاها من الصيد (كنز)، أو صناديق الدنجن والمناجم المهجورة والقصور، أو من قروي أمين مكتبة (Librarian) بمستوى Master مقابل 20 زمردة. وإذا الغش مفعّل: `/give @s minecraft:name_tag`.
+> ملاحظة: بطاقة الاسم تشتغل للتسمية بس مو شرط — أي غرض مسمّى في السندان يكفي، فما تحتاج تدوّر بطاقة نادرة. (بطاقات الاسم ما تنصنع في الفانيلا؛ تلقاها من الصيد أو صناديق الدنجن أو قروي أمين مكتبة Master مقابل 20 زمردة.)
 
 ## التثبيت
 
@@ -84,10 +84,10 @@ C C C
 - **Teleporting:** click a stone with an **empty hand** (plain click) to travel to the selected destination. Teleporting costs **no XP** and works **cross-dimension** (Overworld / Nether / End).
 - **Choosing a destination:** **sneak-click** a stone with an empty hand; each click cycles the destination and shows a single chat line: «منطقة الخشب الأسود ▶ الوجهة» ("Dark Oak Area ▶ Destination"). Then plain-click to travel there.
 - **Quick return:** a plain click **without selecting a destination** returns you to the last stone you teleported from. So you can ping-pong between two stones with plain clicks only; sneak-selecting a destination overrides the automatic return for that trip.
-- **Renaming a stone:** rename a **name tag** on an anvil, hold it, and sneak-click the stone — it takes that name and keeps it. **The tag is not consumed** and can be reused.
+- **Renaming a stone:** rename **any item** on an anvil — a name tag, a sword, a pickaxe, anything — hold it, and sneak-click the stone: it takes that name and keeps it. **The item is not consumed** and can be reused.
 - **Removing a stone:** break it and it is unregistered automatically.
 
-> About name tags: they are not craftable in vanilla. Find them by fishing (treasure), in dungeon/mineshaft/mansion chests, or from a master-level Librarian villager for 20 emeralds. With cheats enabled: `/give @s minecraft:name_tag`.
+> Note: a name tag works for renaming but is not required — any anvil-renamed item will do, so there is no need to hunt for a rare tag. (Name tags are not craftable in vanilla; find them by fishing, in dungeon chests, or from a master-level Librarian for 20 emeralds.)
 
 ## Install
 
